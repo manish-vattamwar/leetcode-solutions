@@ -2,7 +2,7 @@
 
 Java solutions and short notes from practice. One file per problem, grouped by topic.
 
-**92 problems** as of 2026-12-13.
+**93 problems** as of 2026-12-13.
 
 ## Add a new solution
 
@@ -120,6 +120,12 @@ Paste your `class Solution` and notes into the generated file under `solutions/<
 | 1200 | [Minimum Absolute Difference](solutions/sorting/1200-minimum-absolute-difference.md) ([LC](https://leetcode.com/problems/minimum-absolute-difference/)) | Easy |
 | 2089 | [Find Target Indices After Sorting Array](solutions/sorting/2089-find-target-indices-after-sorting-array.md) ([LC](https://leetcode.com/problems/find-target-indices-after-sorting-array/)) | Easy |
 | 2389 | [Longest Subsequence With Limited Sum](solutions/sorting/2389-longest-subsequence-with-limited-sum.md) ([LC](https://leetcode.com/problems/longest-subsequence-with-limited-sum/)) | Easy |
+
+### binary-search (1)
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 1283 | [Find the smallest divisor Given a Threshold](solutions/binary-search/1283-find-the-smallest-divisor-given-a-threshold.md) ([LC](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/)) | Medium |
 
 ### bit-manipulation (7)
 

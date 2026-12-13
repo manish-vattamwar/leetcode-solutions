@@ -1,18 +1,18 @@
 ---
-id: {id}
-title: "{title}"
-difficulty: {difficulty}
-topic: {topic}
-language: {language}
-leetcode: {url}
-solved: {solved}
+id: $id
+title: "$title"
+difficulty: $difficulty
+topic: $topic
+language: $language
+leetcode: $url
+solved: $solved
 ---
 
-# {id}. {title}
+# $id. $title
 
-{difficulty} · {language} · [LeetCode]({url})
+$difficulty · $language · [LeetCode]($url)
 
-**Solved:** {solved} · **Runtime:** {runtime} · **Memory:** {memory}
+**Solved:** $solved · **Runtime:** $runtime · **Memory:** $memory
 
 ## Approach
 

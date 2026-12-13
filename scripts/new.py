@@ -5,12 +5,12 @@ from __future__ import annotations
 
 import argparse
 import sys
-from pathlib import Path
+from string import Template
 
 from common import ROOT, SOLUTIONS, filename, leetcode_url
 from topics import DEFAULT_TOPIC, TOPICS
 
-TEMPLATE = (ROOT / "templates" / "solution.md").read_text()
+TEMPLATE = Template((ROOT / "templates" / "solution.md").read_text())
 
 
 def main() -> int:
@@ -33,7 +33,7 @@ def main() -> int:
         print(f"already exists: {dest.relative_to(ROOT)}", file=sys.stderr)
         return 1
 
-    text = TEMPLATE.format(
+    text = TEMPLATE.substitute(
         id=args.id,
         title=args.title,
         difficulty=args.difficulty,

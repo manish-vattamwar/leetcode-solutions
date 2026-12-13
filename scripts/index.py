@@ -16,6 +16,7 @@ TOPIC_ORDER = [
     "sliding-window",
     "stack",
     "sorting",
+    "binary-search",
     "bit-manipulation",
     "graphs",
     "math",

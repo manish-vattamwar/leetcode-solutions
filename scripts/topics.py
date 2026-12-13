@@ -8,6 +8,7 @@ TOPICS = {
     54: "arrays",
     66: "arrays",
     121: "arrays",
+    1283: "binary-search",
     136: "bit-manipulation",
     151: "strings",
     181: "sql",
